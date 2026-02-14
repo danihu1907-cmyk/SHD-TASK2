@@ -1,0 +1,26 @@
+<div class="container mt-4">
+  <div class="card" *ngIf="reporte">
+    <div class="card-header">Detalle del reporte</div>
+
+    <div class="card-body">
+      <h5 class="card-title">
+        {{ reporte.nombre }}
+      </h5>
+
+      <p>Valor: {{ reporte.valor }}</p>
+
+      <p>
+        Estado:
+        <span
+          class="badge"
+          [class.bg-danger]="reporte.estado === 'ALARMA'"
+          [class.bg-success]="reporte.estado !== 'ALARMA'"
+        >
+          {{ reporte.estado }}
+        </span>
+      </p>
+
+      <a routerLink="/lista" class="btn btn-secondary"> Volver </a>
+    </div>
+  </div>
+</div>

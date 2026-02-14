@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <div class="card">
+    <div class="card-header bg-primary text-white">Nuevo reporte</div>
+
+    <div class="card-body">
+      <form (ngSubmit)="guardar()">
+        <div class="mb-3">
+          <label class="form-label">Nombre</label>
+          <input class="form-control" [(ngModel)]="nombre" name="nombre" required />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Valor</label>
+          <input type="number" class="form-control" [(ngModel)]="valor" name="valor" required />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Estado</label>
+          <select class="form-select" [(ngModel)]="estado" name="estado">
+            <option value="ACTIVO">ACTIVO</option>
+            <option value="INACTIVO">INACTIVO</option>
+            <option value="ALARMA">ALARMA</option>
+          </select>
+        </div>
+
+        <button class="btn btn-success" type="submit">Guardar</button>
+      </form>
+    </div>
+  </div>
+</div>
